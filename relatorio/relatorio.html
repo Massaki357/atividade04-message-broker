@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Atividade 04 – Message Broker – Relatório Técnico</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm 16mm; @bottom-right { content: "Página " counter(page) " de " counter(pages); font: 8pt Segoe UI, sans-serif; color: #667085; } }
+  * { box-sizing: border-box; }
+  body { font: 9.6pt/1.42 "Segoe UI", Arial, sans-serif; color: #1d2433; margin: 0; }
+  h1 { font-size: 17pt; margin: 0 0 2px; color: #143a8c; }
+  h2 { font-size: 12pt; margin: 14px 0 6px; padding-bottom: 3px; border-bottom: 2px solid #1f4fd1; color: #143a8c; break-after: avoid; }
+  h3 { font-size: 10.2pt; margin: 10px 0 4px; break-after: avoid; }
+  p { margin: 0 0 6px; text-align: justify; }
+  ul { margin: 0 0 6px; padding-left: 18px; } li { margin-bottom: 2px; }
+  code { font: 8.6pt Consolas, monospace; background: #eef1f6; padding: 0 3px; border-radius: 3px; }
+  .capa { border: 1px solid #d4dbe8; border-left: 5px solid #1f4fd1; padding: 10px 14px; margin-bottom: 8px; background: #f7f9fc; }
+  .capa .sub { color: #475467; font-size: 9.5pt; }
+  .capa table { margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.6pt; margin: 4px 0 8px; break-inside: avoid; }
+  th, td { border: 1px solid #d4dbe8; padding: 3px 6px; text-align: left; vertical-align: top; }
+  th { background: #e9eef8; }
+  .capa table, .capa td { border: 0; padding: 1px 12px 1px 0; font-size: 9.5pt; background: none; }
+  figure { margin: 6px 0 10px; break-inside: avoid; }
+  figure img { width: 100%; border: 1px solid #d4dbe8; display: block; }
+  figcaption { font-size: 8.3pt; color: #475467; margin-top: 3px; text-align: justify; }
+  figcaption b { color: #1d2433; }
+  .par { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .par3 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 10px; align-items: start; }
+  .nota { font-size: 8.4pt; color: #475467; }
+  .quebra { break-before: page; }
+  svg text { font-family: "Segoe UI", Arial, sans-serif; }
+figure img { max-height: 77mm; object-fit: contain; object-position: left center; width:auto; max-width:100%; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <h1>Atividade 04 – Message Broker</h1>
+  <div class="sub">Relatório Técnico Executivo · Loja on-line com Arquitetura Orientada a Eventos (RabbitMQ) · Grupo Anchieta · Prof. Clayton Valdo · 28/11/2026</div>
+  <table>
+    <tr><td><b>Felipe Massaki Kimura</b></td><td>RA 2401942</td></tr>
+    <tr><td><b>Gabriel Carlos Alexandre de Almeida</b></td><td>RA 2403736</td></tr>
+  </table>
+</div>
+
+<h2>1. Domínio e objetivo</h2>
+<p>O domínio escolhido é uma <b>loja on-line</b>. Ao finalizar a compra, o navegador envia o carrinho para a API
+(<code>POST /api/pedidos</code>). A API valida o pedido (cliente, itens e quantidades; o preço vem do catálogo do servidor),
+publica o evento <code>pedido.criado</code> no RabbitMQ e devolve <b>HTTP 202 – "Pedido Recebido / Em Processamento"</b>
+sem esperar nenhum serviço interno. Pagamento, estoque, expedição e notificação são processos independentes, que reagem
+aos eventos e publicam novos eventos (coreografia). Tecnologias: Python 3.13, Flask 3.1 (API e página), pika 1.3 (cliente AMQP),
+RabbitMQ 3.13 com o plugin de gerenciamento, em Docker (o endereço do broker vem da variável <code>AMQP_URL</code>,
+então a mesma aplicação roda no CloudAMQP).</p>
+
+<h2>2. Arquitetura orientada a eventos</h2>
+<figure>
+<svg viewBox="0 0 720 405" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475467"/></marker>
+    <marker id="v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b42318"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd1"/></marker>
+  </defs>
+  <style>
+    .cx{fill:#fff;stroke:#98a2b3;stroke-width:1.2} .ex{fill:#fff4e5;stroke:#d97706;stroke-width:1.5}
+    .fi{fill:#eef4ff;stroke:#1f4fd1;stroke-width:1.2} .wk{fill:#ecfdf3;stroke:#12805c;stroke-width:1.2}
+    .dl{fill:#fef3f2;stroke:#b42318;stroke-width:1.3}
+    .t{font-size:11px;font-weight:600;fill:#1d2433} .p{font-size:9px;fill:#475467}
+    .l{stroke:#475467;stroke-width:1.2;fill:none} .r{stroke:#1f4fd1;stroke-width:1.2;fill:none;stroke-dasharray:5 3}
+    .d{stroke:#b42318;stroke-width:1.3;fill:none;stroke-dasharray:5 3}
+  </style>
+  <!-- coreografia: workers publicam de volta -->
+  <path class="r" d="M640,40 V16 H245 V188" marker-end="url(#a)"/>
+  <text class="p" x="300" y="12" style="fill:#1f4fd1">payment, stock e shipping publicam novos eventos na mesma exchange (coreografia)</text>
+
+  <rect class="cx" x="10" y="80" width="120" height="40" rx="6"/><text class="t" x="70" y="104" text-anchor="middle">Navegador (loja)</text>
+  <path class="l" d="M70,120 V188" marker-end="url(#s)"/><text class="p" x="76" y="158">HTTP POST</text>
+  <rect class="cx" x="10" y="190" width="120" height="50" rx="6"/><text class="t" x="70" y="211" text-anchor="middle">API Flask</text><text class="p" x="70" y="226" text-anchor="middle">responde 202 na hora</text>
+  <path class="l" d="M130,215 H178" marker-end="url(#s)"/><text class="p" x="154" y="207" text-anchor="middle">pedido.</text><text class="p" x="154" y="231" text-anchor="middle">criado</text>
+  <rect class="ex" x="180" y="190" width="130" height="50" rx="6"/><text class="t" x="245" y="211" text-anchor="middle">loja.eventos</text><text class="p" x="245" y="226" text-anchor="middle">exchange topic, durável</text>
+
+  <g>
+    <path class="l" d="M310,215 L358,62" marker-end="url(#s)"/><path class="l" d="M310,215 L358,122" marker-end="url(#s)"/>
+    <path class="l" d="M310,215 L358,182" marker-end="url(#s)"/><path class="l" d="M310,215 L358,242" marker-end="url(#s)"/>
+    <path class="l" d="M310,215 L358,302" marker-end="url(#s)"/>
+  </g>
+  <rect class="fi" x="360" y="40" width="160" height="44" rx="5"/><text class="t" x="370" y="58">q.pagamentos</text><text class="p" x="370" y="74">pedido.criado</text>
+  <rect class="fi" x="360" y="100" width="160" height="44" rx="5"/><text class="t" x="370" y="118">q.estoque</text><text class="p" x="370" y="134">pedido.criado, pagamento.recusado</text>
+  <rect class="fi" x="360" y="160" width="160" height="44" rx="5"/><text class="t" x="370" y="178">q.notificacoes</text><text class="p" x="370" y="194">pedido.*, pagamento.*, estoque.*</text>
+  <rect class="fi" x="360" y="220" width="160" height="44" rx="5"/><text class="t" x="370" y="238">q.expedicao</text><text class="p" x="370" y="254">pagamento.aprovado, estoque.reservado</text>
+  <rect class="fi" x="360" y="280" width="160" height="44" rx="5"/><text class="t" x="370" y="298">q.status-api</text><text class="p" x="370" y="314"># (todos os eventos)</text>
+
+  <path class="l" d="M520,62 H558" marker-end="url(#s)"/><path class="l" d="M520,122 H558" marker-end="url(#s)"/>
+  <path class="l" d="M520,182 H558" marker-end="url(#s)"/><path class="l" d="M520,242 H558" marker-end="url(#s)"/><path class="l" d="M520,302 H558" marker-end="url(#s)"/>
+  <rect class="wk" x="560" y="40" width="155" height="44" rx="5"/><text class="t" x="570" y="58">payment_service ×2</text><text class="p" x="570" y="74">→ pagamento.aprovado / recusado</text>
+  <rect class="wk" x="560" y="100" width="155" height="44" rx="5"/><text class="t" x="570" y="118">stock_service</text><text class="p" x="570" y="134">→ reserva, liberação ou falta</text>
+  <rect class="wk" x="560" y="160" width="155" height="44" rx="5"/><text class="t" x="570" y="178">notification_service</text><text class="p" x="570" y="194">e-mail a cada evento</text>
+  <rect class="wk" x="560" y="220" width="155" height="44" rx="5"/><text class="t" x="570" y="238">shipping_service</text><text class="p" x="570" y="254">→ pedido.enviado</text>
+  <rect class="wk" x="560" y="280" width="155" height="44" rx="5"/><text class="t" x="570" y="298">API (consumidora)</text><text class="p" x="570" y="314">atualiza o status na tela</text>
+
+  <path class="d" d="M440,324 V353" marker-end="url(#v)"/>
+  <text class="p" x="250" y="345" style="fill:#b42318">basic_nack(requeue=False)</text><text class="p" x="250" y="357" style="fill:#b42318">de qualquer fila de trabalho</text>
+  <rect class="dl" x="360" y="355" width="160" height="44" rx="5"/><text class="t" x="370" y="373">loja.dlx</text><text class="p" x="370" y="389">Dead Letter Exchange, fanout</text>
+  <path class="d" d="M520,377 H558" marker-end="url(#v)"/>
+  <rect class="dl" x="560" y="355" width="155" height="44" rx="5"/><text class="t" x="570" y="373">q.dlq</text><text class="p" x="570" y="389">Dead Letter Queue (inspeção)</text>
+</svg>
+<figcaption><b>Figura 1 — Diagrama da arquitetura.</b> Um único <code>pedido.criado</code> é roteado pela exchange topic para três serviços
+ao mesmo tempo (pub/sub). Cada serviço publica o seu resultado na mesma exchange, o que aciona o próximo elo:
+<code>pagamento.aprovado + estoque.reservado → pedido.enviado</code>, ou <code>pedido.criado → pagamento.recusado → estoque.liberado</code> (compensação).</figcaption>
+</figure>
+
+<h3 class="quebra">Mapeamento de exchanges, filas e routing keys</h3>
+<table>
+  <tr><th>Exchange (tipo)</th><th>Fila</th><th>Binding / routing key</th><th>Consumidor</th><th>Evento publicado</th></tr>
+  <tr><td rowspan="5"><code>loja.eventos</code><br>(topic, durável)</td><td><code>q.pagamentos</code></td><td><code>pedido.criado</code></td><td>payment_service.py (2 instâncias)</td><td><code>pagamento.aprovado</code> / <code>pagamento.recusado</code></td></tr>
+  <tr><td><code>q.estoque</code></td><td><code>pedido.criado</code>, <code>pagamento.recusado</code></td><td>stock_service.py</td><td><code>estoque.reservado</code> / <code>estoque.liberado</code> / <code>estoque.insuficiente</code></td></tr>
+  <tr><td><code>q.notificacoes</code></td><td><code>pedido.*</code>, <code>pagamento.*</code>, <code>estoque.*</code></td><td>notification_service.py</td><td>—</td></tr>
+  <tr><td><code>q.expedicao</code></td><td><code>pagamento.aprovado</code>, <code>estoque.reservado</code></td><td>shipping_service.py</td><td><code>pedido.enviado</code></td></tr>
+  <tr><td><code>q.status-api</code></td><td><code>#</code></td><td>API (thread consumidora)</td><td>—</td></tr>
+  <tr><td><code>loja.dlx</code> (fanout, durável)</td><td><code>q.dlq</code></td><td>sem routing key (fanout)</td><td>nenhum — análise no painel</td><td>—</td></tr>
+</table>
+
+<h3>Configuração de confiabilidade (Etapas 3 a 5)</h3>
+<ul>
+  <li><b>Durabilidade:</b> exchanges e filas com <code>durable=True</code>; toda mensagem com <code>delivery_mode=2</code>. A API publica com <i>publisher confirms</i> e só responde 202 depois que o broker confirma o recebimento.</li>
+  <li><b>ACK manual:</b> nenhum <code>auto_ack=True</code> no projeto. O <code>basic_ack</code> só é enviado depois da regra de negócio; se o worker cair antes, a mensagem volta para a fila e é reentregue (<code>redelivered=True</code>).</li>
+  <li><b>DLQ:</b> as cinco filas de trabalho têm <code>x-dead-letter-exchange=loja.dlx</code>. Erro de negócio (pagamento acima do limite de R$ 5.000) ou payload inválido → <code>basic_nack(requeue=False)</code> → <code>q.dlq</code>, sem loop.</li>
+  <li><b>Competing consumers:</b> <code>basic_qos(prefetch_count=1)</code>: cada instância recebe uma mensagem por vez e o broker distribui entre as réplicas.</li>
+  <li><b>Recuperação:</b> se a conexão com o broker cai, os workers reconectam sozinhos; a API reabre a conexão de publicação na próxima requisição (ou responde 503 se o broker estiver fora).</li>
+</ul>
+
+<h2 class="quebra">3. Testes com a aplicação em execução</h2><h3>Compra, queda e recuperação</h3><p>O ensaio usou uma cópia do ZIP, um RabbitMQ isolado e 0,35 s de trabalho simulado por evento. Os tempos da demonstração padrão são descritos na seção 4.</p><figure><img src="img/revisao_normal.png"><figcaption>O pedido PED-E32CE1FC recebeu HTTP 202 em 15,1 ms medidos pela API. No terminal da expedição, o pagamento chegou primeiro. A publicação de pedido.enviado ocorreu após a reserva do mesmo pedido.</figcaption></figure><figure><img src="img/revisao_queda.png"><figcaption>Com o pagamento desligado, três compras feitas na loja ficaram em Ready na fila q.pagamentos. O RabbitMQ foi reiniciado e a consulta à fila novamente encontrou as três mensagens, com zero consumidores.</figcaption></figure><figure><img src="img/revisao_retomada.png"><figcaption>Ao religar o worker, a nova instância processou os três pedidos retidos. A fila chegou a zero e os três pedidos chegaram a Enviado na loja.</figcaption></figure><h3>Validação do carrinho e falta de estoque</h3><p>Carrinho vazio, item em formato de texto, código de produto em lista e quantidade 1,9 receberam HTTP 400. O pedido PED-3754A4D7, com pagamento aprovado e saldo insuficiente para três monitores, terminou em Estoque insuficiente. A expedição não publicou pedido.enviado.</p><h2 class="quebra">3.1 Isolamento de falhas via DLQ</h2><figure><img src="img/revisao_dlq.png"><figcaption>No terminal do pagamento, as linhas vermelhas registram duas rejeições sem reenvio: o notebook de R$ 7.499 acima do limite e o pedido de teste com total inválido.</figcaption></figure><figure><img src="img/revisao_filasdlq.png"><figcaption>O painel registra três mensagens na q.dlq. A inspeção de x-death identificou duas rejeições originadas em q.pagamentos e uma em q.estoque, todas com motivo rejected e count igual a 1.</figcaption></figure><figure><img src="img/3_dlq_painel_mensagem1.png"><figcaption>Detalhe do cabeçalho x-death no RabbitMQ Management, registrado no ensaio original. Em um teste adicional da revisão, JSON ilegível entregue diretamente a q.status-api também chegou à DLQ com essa fila de origem.</figcaption></figure><h2 class="quebra">3.2 Escalabilidade horizontal</h2><figure><img src="img/4_escala_painel_2_consumidores.png"><figcaption>Configuração do ensaio original no painel: dois consumidores na mesma fila, com confirmação manual e prefetch 1. As capturas de terminal abaixo são do novo ensaio com a aplicação revisada.</figcaption></figure><figure><img src="img/revisao_replicaA.png"><figcaption>O botão de rajada publicou dez compras. A instância payment#46628 passou de três confirmações anteriores para oito: processou cinco pedidos da rajada.</figcaption></figure><figure><img src="img/revisao_replicaB.png"><figcaption>A segunda instância, payment#18792, processou os outros cinco. Os dez pedidos terminaram em Enviado. A divisão foi conferida pelo identificador da réplica registrado em cada pedido.</figcaption></figure><h2 class="quebra">4. Análise comparativa: chamadas síncronas × mensageria assíncrona</h2>
+<p>Na versão síncrona tradicional, a API chamaria por HTTP o pagamento, o estoque, a expedição e a notificação, um depois do outro, e só responderia
+ao navegador no fim. Com os tempos de processamento simulados neste projeto (pagamento 2 s, estoque 1 s, expedição 1 s, notificação 0,3 s por mensagem),
+a comparação fica assim:</p>
+<table>
+  <tr><th>Critério</th><th>Chamadas síncronas (HTTP encadeado)</th><th>Mensageria assíncrona (este projeto)</th></tr>
+  <tr><td>Tempo de resposta ao cliente</td><td>Soma de todas as etapas: cerca de 5 s por pedido (estimativa com os tempos acima)</td><td>15,1 ms na compra do ensaio revisado (medição interna da API)</td></tr>
+  <tr><td>Acoplamento</td><td>A API conhece o endereço e o contrato de cada serviço</td><td>A API só conhece a exchange e o nome do evento; novos consumidores entram com um binding, sem mudar a API</td></tr>
+  <tr><td>Serviço fora do ar</td><td>A compra falha (erro 5xx) ou fica pendurada até o timeout</td><td>A compra é aceita; a mensagem espera na fila e é processada quando o serviço volta</td></tr>
+  <tr><td>Falha no meio do processamento</td><td>Estado incerto; precisa de retry manual no chamador</td><td>Sem ACK, a mensagem é reentregue a outra instância</td></tr>
+  <tr><td>Mensagem com erro</td><td>Erro devolvido ao usuário ou perdido em log</td><td>Isolada na DLQ com origem e motivo, sem travar a fila</td></tr>
+  <tr><td>Picos de carga</td><td>Cada requisição prende uma thread até o fim; pico vira lentidão ou erro</td><td>A fila absorve o pico; basta subir mais instâncias do worker</td></tr>
+  <tr><td>Consistência</td><td>Imediata: a resposta já traz o resultado final</td><td>Eventual: o cliente vê "Em processamento" e o status muda depois</td></tr>
+  <tr><td>Complexidade</td><td>Menor: fluxo linear, fácil de depurar</td><td>Maior: broker para operar, rastrear eventos entre serviços, tratar mensagens repetidas</td></tr>
+</table>
+<p><b>Custos do modelo assíncrono que apareceram na prática.</b> (1) A entrega é <i>pelo menos uma vez</i>: uma mensagem reentregue
+pode ser processada duas vezes se o serviço cair depois de agir e antes do ACK, então em produção os consumidores precisariam ser idempotentes
+(por exemplo, registrar o <code>evento_id</code> já processado). (2) A biblioteca pika não é thread-safe: compartilhar uma conexão entre as threads do Flask
+deixou a rajada lenta (respostas de até 14 s); a solução foi uma única thread publicadora, dona da conexão, que recebe os eventos das requisições
+por uma fila interna — o que levou as respostas para 100–436 ms. (3) Ao reiniciar o broker no meio de uma rajada, os workers precisaram de
+uma rotina de reconexão; com ela, as mensagens sem ACK foram reentregues e os 10 pedidos terminaram "Enviado".</p>
+
+<h2>5. Conclusão e lições aprendidas</h2>
+<ul>
+  <li>Publicar um evento e responder 202 separa o tempo do cliente do tempo dos serviços: o navegador recebe a confirmação antes do fim do processamento.</li>
+  <li>Durabilidade, <code>delivery_mode=2</code> e ACK manual funcionam juntos: nenhuma mensagem se perdeu na queda de um worker nem no reinício do broker.</li>
+  <li>A DLQ transforma um erro em algo observável: a mensagem ruim sai do caminho, com o motivo registrado, e a fila continua andando.</li>
+  <li>Escalar virou uma decisão de operação, não de código: abrir um segundo terminal com o mesmo worker dividiu a carga 5 × 5.</li>
+  <li>Em troca, o sistema passa a ter consistência eventual e exige cuidado com reentregas, reconexão e rastreamento dos eventos.</li>
+</ul>
+
+</body>
+</html>

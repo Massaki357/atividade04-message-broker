@@ -1,0 +1,11 @@
+[93m[12:27:54.407] [payment#38312] conectado, aguardando mensagens da fila 'q.pagamentos' (Ctrl+C para parar)[0m
+[96m[12:28:00.175] [payment#38312] recebeu pedido.criado | pedido PED-2E459796[0m
+[96m[12:28:02.227] [payment#38312]    publicou -> pagamento.aprovado[0m
+[92m[12:28:02.227] [payment#38312]    pagamento de R$ 609.70 APROVADO[0m
+[92m[12:28:02.227] [payment#38312] ACK ok (total processadas por esta instância: 1)[0m
+[96m[12:28:31.061] [payment#38312] recebeu pedido.criado | pedido PED-908F5E73[0m
+[96m[12:28:33.067] [payment#38312]    publicou -> pagamento.aprovado[0m
+[92m[12:28:33.067] [payment#38312]    pagamento de R$ 1758.00 APROVADO[0m
+[92m[12:28:33.067] [payment#38312] ACK ok (total processadas por esta instância: 2)[0m
+[96m[12:33:00.750] [payment#38312] recebeu pedido.criado | pedido PED-6AFD235B[0m
+[12:33:02.521] *** processo encerrado à força (simulação de queda) ***

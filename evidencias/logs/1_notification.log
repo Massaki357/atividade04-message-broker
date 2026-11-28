@@ -1,0 +1,208 @@
+[93m[12:27:54.581] [notification#39952] conectado, aguardando mensagens da fila 'q.notificacoes' (Ctrl+C para parar)[0m
+[96m[12:28:00.175] [notification#39952] recebeu pedido.criado | pedido PED-2E459796[0m
+[92m[12:28:00.475] [notification#39952]    e-mail para Ana Souza: Recebemos seu pedido PED-2E459796 (R$ 609.70). Ele está em processamento.[0m
+[92m[12:28:00.476] [notification#39952] ACK ok (total processadas por esta instância: 1)[0m
+[96m[12:28:01.220] [notification#39952] recebeu estoque.reservado | pedido PED-2E459796[0m
+[92m[12:28:01.520] [notification#39952]    e-mail para Ana Souza: Os itens do pedido PED-2E459796 foram separados no estoque.[0m
+[92m[12:28:01.521] [notification#39952] ACK ok (total processadas por esta instância: 2)[0m
+[96m[12:28:02.219] [notification#39952] recebeu pagamento.aprovado | pedido PED-2E459796[0m
+[92m[12:28:02.520] [notification#39952]    e-mail para Ana Souza: Pagamento do pedido PED-2E459796 aprovado![0m
+[92m[12:28:02.520] [notification#39952] ACK ok (total processadas por esta instância: 3)[0m
+[96m[12:28:03.267] [notification#39952] recebeu pedido.enviado | pedido PED-2E459796[0m
+[92m[12:28:03.568] [notification#39952]    e-mail para Ana Souza: Pedido PED-2E459796 enviado! Código de rastreio: BR210994491.[0m
+[92m[12:28:03.568] [notification#39952] ACK ok (total processadas por esta instância: 4)[0m
+[96m[12:28:31.061] [notification#39952] recebeu pedido.criado | pedido PED-908F5E73[0m
+[92m[12:28:31.362] [notification#39952]    e-mail para Bruno Lima: Recebemos seu pedido PED-908F5E73 (R$ 1758.00). Ele está em processamento.[0m
+[92m[12:28:31.362] [notification#39952] ACK ok (total processadas por esta instância: 5)[0m
+[96m[12:28:32.065] [notification#39952] recebeu estoque.reservado | pedido PED-908F5E73[0m
+[92m[12:28:32.365] [notification#39952]    e-mail para Bruno Lima: Os itens do pedido PED-908F5E73 foram separados no estoque.[0m
+[92m[12:28:32.366] [notification#39952] ACK ok (total processadas por esta instância: 6)[0m
+[96m[12:28:33.063] [notification#39952] recebeu pagamento.aprovado | pedido PED-908F5E73[0m
+[92m[12:28:33.364] [notification#39952]    e-mail para Bruno Lima: Pagamento do pedido PED-908F5E73 aprovado![0m
+[92m[12:28:33.364] [notification#39952] ACK ok (total processadas por esta instância: 7)[0m
+[96m[12:28:34.066] [notification#39952] recebeu pedido.enviado | pedido PED-908F5E73[0m
+[92m[12:28:34.366] [notification#39952]    e-mail para Bruno Lima: Pedido PED-908F5E73 enviado! Código de rastreio: BR838172430.[0m
+[92m[12:28:34.366] [notification#39952] ACK ok (total processadas por esta instância: 8)[0m
+[96m[12:33:00.750] [notification#39952] recebeu pedido.criado | pedido PED-6AFD235B[0m
+[92m[12:33:01.050] [notification#39952]    e-mail para Carlos Mendes: Recebemos seu pedido PED-6AFD235B (R$ 1499.00). Ele está em processamento.[0m
+[92m[12:33:01.050] [notification#39952] ACK ok (total processadas por esta instância: 9)[0m
+[96m[12:33:01.751] [notification#39952] recebeu estoque.reservado | pedido PED-6AFD235B[0m
+[92m[12:33:02.052] [notification#39952]    e-mail para Carlos Mendes: Os itens do pedido PED-6AFD235B foram separados no estoque.[0m
+[92m[12:33:02.052] [notification#39952] ACK ok (total processadas por esta instância: 10)[0m
+[96m[12:33:03.828] [notification#39952] recebeu pedido.criado | pedido PED-2AC904E7[0m
+[92m[12:33:04.128] [notification#39952]    e-mail para Daniela Rocha: Recebemos seu pedido PED-2AC904E7 (R$ 349.90). Ele está em processamento.[0m
+[92m[12:33:04.129] [notification#39952] ACK ok (total processadas por esta instância: 11)[0m
+[96m[12:33:04.129] [notification#39952] recebeu pedido.criado | pedido PED-F47A734E[0m
+[92m[12:33:04.430] [notification#39952]    e-mail para Eduardo Alves: Recebemos seu pedido PED-F47A734E (R$ 259.00). Ele está em processamento.[0m
+[92m[12:33:04.430] [notification#39952] ACK ok (total processadas por esta instância: 12)[0m
+[96m[12:33:04.431] [notification#39952] recebeu pedido.criado | pedido PED-FDF4AF95[0m
+[92m[12:33:04.731] [notification#39952]    e-mail para Fernanda Dias: Recebemos seu pedido PED-FDF4AF95 (R$ 129.90). Ele está em processamento.[0m
+[92m[12:33:04.732] [notification#39952] ACK ok (total processadas por esta instância: 13)[0m
+[96m[12:33:04.830] [notification#39952] recebeu estoque.reservado | pedido PED-2AC904E7[0m
+[92m[12:33:05.130] [notification#39952]    e-mail para Daniela Rocha: Os itens do pedido PED-2AC904E7 foram separados no estoque.[0m
+[92m[12:33:05.131] [notification#39952] ACK ok (total processadas por esta instância: 14)[0m
+[96m[12:33:05.876] [notification#39952] recebeu estoque.reservado | pedido PED-F47A734E[0m
+[92m[12:33:06.176] [notification#39952]    e-mail para Eduardo Alves: Os itens do pedido PED-F47A734E foram separados no estoque.[0m
+[92m[12:33:06.176] [notification#39952] ACK ok (total processadas por esta instância: 15)[0m
+[96m[12:33:06.924] [notification#39952] recebeu estoque.reservado | pedido PED-FDF4AF95[0m
+[92m[12:33:07.224] [notification#39952]    e-mail para Fernanda Dias: Os itens do pedido PED-FDF4AF95 foram separados no estoque.[0m
+[92m[12:33:07.224] [notification#39952] ACK ok (total processadas por esta instância: 16)[0m
+[96m[12:33:20.951] [notification#39952] recebeu pagamento.aprovado | pedido PED-6AFD235B[0m
+[92m[12:33:21.251] [notification#39952]    e-mail para Carlos Mendes: Pagamento do pedido PED-6AFD235B aprovado![0m
+[92m[12:33:21.252] [notification#39952] ACK ok (total processadas por esta instância: 17)[0m
+[96m[12:33:21.955] [notification#39952] recebeu pedido.enviado | pedido PED-6AFD235B[0m
+[92m[12:33:22.256] [notification#39952]    e-mail para Carlos Mendes: Pedido PED-6AFD235B enviado! Código de rastreio: BR945580146.[0m
+[92m[12:33:22.256] [notification#39952] ACK ok (total processadas por esta instância: 18)[0m
+[96m[12:33:22.999] [notification#39952] recebeu pagamento.aprovado | pedido PED-2AC904E7[0m
+[92m[12:33:23.300] [notification#39952]    e-mail para Daniela Rocha: Pagamento do pedido PED-2AC904E7 aprovado![0m
+[92m[12:33:23.300] [notification#39952] ACK ok (total processadas por esta instância: 19)[0m
+[96m[12:33:24.001] [notification#39952] recebeu pedido.enviado | pedido PED-2AC904E7[0m
+[92m[12:33:24.301] [notification#39952]    e-mail para Daniela Rocha: Pedido PED-2AC904E7 enviado! Código de rastreio: BR213409859.[0m
+[92m[12:33:24.302] [notification#39952] ACK ok (total processadas por esta instância: 20)[0m
+[96m[12:33:25.047] [notification#39952] recebeu pagamento.aprovado | pedido PED-F47A734E[0m
+[92m[12:33:25.347] [notification#39952]    e-mail para Eduardo Alves: Pagamento do pedido PED-F47A734E aprovado![0m
+[92m[12:33:25.348] [notification#39952] ACK ok (total processadas por esta instância: 21)[0m
+[96m[12:33:26.049] [notification#39952] recebeu pedido.enviado | pedido PED-F47A734E[0m
+[92m[12:33:26.349] [notification#39952]    e-mail para Eduardo Alves: Pedido PED-F47A734E enviado! Código de rastreio: BR125638833.[0m
+[92m[12:33:26.350] [notification#39952] ACK ok (total processadas por esta instância: 22)[0m
+[96m[12:33:27.095] [notification#39952] recebeu pagamento.aprovado | pedido PED-FDF4AF95[0m
+[92m[12:33:27.395] [notification#39952]    e-mail para Fernanda Dias: Pagamento do pedido PED-FDF4AF95 aprovado![0m
+[92m[12:33:27.396] [notification#39952] ACK ok (total processadas por esta instância: 23)[0m
+[96m[12:33:28.097] [notification#39952] recebeu pedido.enviado | pedido PED-FDF4AF95[0m
+[92m[12:33:28.397] [notification#39952]    e-mail para Fernanda Dias: Pedido PED-FDF4AF95 enviado! Código de rastreio: BR431466790.[0m
+[92m[12:33:28.397] [notification#39952] ACK ok (total processadas por esta instância: 24)[0m
+[96m[12:33:55.513] [notification#39952] recebeu pedido.criado | pedido PED-44E0DF52[0m
+[92m[12:33:55.814] [notification#39952]    e-mail para Gabriela Nunes: Recebemos seu pedido PED-44E0DF52 (R$ 7499.00). Ele está em processamento.[0m
+[92m[12:33:55.814] [notification#39952] ACK ok (total processadas por esta instância: 25)[0m
+[96m[12:33:55.838] [notification#39952] recebeu pedido.criado | pedido PED-CORROMP-C69A[0m
+[92m[12:33:56.139] [notification#39952]    e-mail para Produtor com defeito: Atualização do pedido PED-CORROMP-C69A (pedido.criado).[0m
+[92m[12:33:56.139] [notification#39952] ACK ok (total processadas por esta instância: 26)[0m
+[96m[12:33:56.515] [notification#39952] recebeu estoque.reservado | pedido PED-44E0DF52[0m
+[92m[12:33:56.815] [notification#39952]    e-mail para Gabriela Nunes: Os itens do pedido PED-44E0DF52 foram separados no estoque.[0m
+[92m[12:33:56.815] [notification#39952] ACK ok (total processadas por esta instância: 27)[0m
+[96m[12:33:57.515] [notification#39952] recebeu pagamento.recusado | pedido PED-44E0DF52[0m
+[92m[12:33:57.815] [notification#39952]    e-mail para Gabriela Nunes: Pagamento do pedido PED-44E0DF52 recusado: sem limite (limite R$ 5000.00).[0m
+[92m[12:33:57.815] [notification#39952] ACK ok (total processadas por esta instância: 28)[0m
+[96m[12:33:58.566] [notification#39952] recebeu estoque.liberado | pedido PED-44E0DF52[0m
+[92m[12:33:58.866] [notification#39952]    e-mail para Gabriela Nunes: A reserva dos itens do pedido PED-44E0DF52 foi cancelada.[0m
+[92m[12:33:58.866] [notification#39952] ACK ok (total processadas por esta instância: 29)[0m
+[96m[12:35:03.221] [notification#39952] recebeu pedido.criado | pedido PED-88D68A60[0m
+[92m[12:35:03.521] [notification#39952]    e-mail para Cliente Rajada 1: Recebemos seu pedido PED-88D68A60 (R$ 349.90). Ele está em processamento.[0m
+[92m[12:35:03.521] [notification#39952] ACK ok (total processadas por esta instância: 30)[0m
+[96m[12:35:03.522] [notification#39952] recebeu pedido.criado | pedido PED-9BF37561[0m
+[92m[12:35:03.822] [notification#39952]    e-mail para Cliente Rajada 2: Recebemos seu pedido PED-9BF37561 (R$ 129.90). Ele está em processamento.[0m
+[92m[12:35:03.822] [notification#39952] ACK ok (total processadas por esta instância: 31)[0m
+[96m[12:35:03.823] [notification#39952] recebeu pedido.criado | pedido PED-25B883AB[0m
+[92m[12:35:04.123] [notification#39952]    e-mail para Cliente Rajada 3: Recebemos seu pedido PED-25B883AB (R$ 1499.00). Ele está em processamento.[0m
+[92m[12:35:04.123] [notification#39952] ACK ok (total processadas por esta instância: 32)[0m
+[96m[12:35:04.124] [notification#39952] recebeu pedido.criado | pedido PED-24406575[0m
+[92m[12:35:04.424] [notification#39952]    e-mail para Cliente Rajada 4: Recebemos seu pedido PED-24406575 (R$ 259.00). Ele está em processamento.[0m
+[92m[12:35:04.425] [notification#39952] ACK ok (total processadas por esta instância: 33)[0m
+[96m[12:35:04.426] [notification#39952] recebeu pedido.criado | pedido PED-37325744[0m
+[92m[12:35:04.726] [notification#39952]    e-mail para Cliente Rajada 5: Recebemos seu pedido PED-37325744 (R$ 349.90). Ele está em processamento.[0m
+[92m[12:35:04.726] [notification#39952] ACK ok (total processadas por esta instância: 34)[0m
+[96m[12:35:04.727] [notification#39952] recebeu pedido.criado | pedido PED-F7A7CD6F[0m
+[92m[12:35:05.027] [notification#39952]    e-mail para Cliente Rajada 6: Recebemos seu pedido PED-F7A7CD6F (R$ 129.90). Ele está em processamento.[0m
+[92m[12:35:05.027] [notification#39952] ACK ok (total processadas por esta instância: 35)[0m
+[96m[12:35:05.028] [notification#39952] recebeu pedido.criado | pedido PED-9DEEE0B6[0m
+[92m[12:35:05.328] [notification#39952]    e-mail para Cliente Rajada 7: Recebemos seu pedido PED-9DEEE0B6 (R$ 1499.00). Ele está em processamento.[0m
+[92m[12:35:05.329] [notification#39952] ACK ok (total processadas por esta instância: 36)[0m
+[96m[12:35:05.329] [notification#39952] recebeu pedido.criado | pedido PED-B0419883[0m
+[92m[12:35:05.630] [notification#39952]    e-mail para Cliente Rajada 8: Recebemos seu pedido PED-B0419883 (R$ 259.00). Ele está em processamento.[0m
+[92m[12:35:05.631] [notification#39952] ACK ok (total processadas por esta instância: 37)[0m
+[96m[12:35:05.631] [notification#39952] recebeu pedido.criado | pedido PED-31404A61[0m
+[92m[12:35:05.931] [notification#39952]    e-mail para Cliente Rajada 9: Recebemos seu pedido PED-31404A61 (R$ 349.90). Ele está em processamento.[0m
+[92m[12:35:05.932] [notification#39952] ACK ok (total processadas por esta instância: 38)[0m
+[96m[12:35:05.932] [notification#39952] recebeu pedido.criado | pedido PED-4D8683CE[0m
+[92m[12:35:06.233] [notification#39952]    e-mail para Cliente Rajada 10: Recebemos seu pedido PED-4D8683CE (R$ 129.90). Ele está em processamento.[0m
+[92m[12:35:06.234] [notification#39952] ACK ok (total processadas por esta instância: 39)[0m
+[96m[12:35:06.234] [notification#39952] recebeu estoque.reservado | pedido PED-88D68A60[0m
+[92m[12:35:06.535] [notification#39952]    e-mail para Cliente Rajada 1: Os itens do pedido PED-88D68A60 foram separados no estoque.[0m
+[92m[12:35:06.536] [notification#39952] ACK ok (total processadas por esta instância: 40)[0m
+[96m[12:35:06.536] [notification#39952] recebeu pagamento.aprovado | pedido PED-88D68A60[0m
+[92m[12:35:06.836] [notification#39952]    e-mail para Cliente Rajada 1: Pagamento do pedido PED-88D68A60 aprovado![0m
+[92m[12:35:06.837] [notification#39952] ACK ok (total processadas por esta instância: 41)[0m
+[96m[12:35:06.837] [notification#39952] recebeu estoque.reservado | pedido PED-9BF37561[0m
+[92m[12:35:07.138] [notification#39952]    e-mail para Cliente Rajada 2: Os itens do pedido PED-9BF37561 foram separados no estoque.[0m
+[92m[12:35:07.138] [notification#39952] ACK ok (total processadas por esta instância: 42)[0m
+[96m[12:35:07.139] [notification#39952] recebeu pagamento.aprovado | pedido PED-9BF37561[0m
+[92m[12:35:07.439] [notification#39952]    e-mail para Cliente Rajada 2: Pagamento do pedido PED-9BF37561 aprovado![0m
+[92m[12:35:07.439] [notification#39952] ACK ok (total processadas por esta instância: 43)[0m
+[96m[12:35:07.440] [notification#39952] recebeu pedido.enviado | pedido PED-88D68A60[0m
+[92m[12:35:07.741] [notification#39952]    e-mail para Cliente Rajada 1: Pedido PED-88D68A60 enviado! Código de rastreio: BR419071363.[0m
+[92m[12:35:07.741] [notification#39952] ACK ok (total processadas por esta instância: 44)[0m
+[96m[12:35:07.742] [notification#39952] recebeu estoque.reservado | pedido PED-25B883AB[0m
+[92m[12:35:08.042] [notification#39952]    e-mail para Cliente Rajada 3: Os itens do pedido PED-25B883AB foram separados no estoque.[0m
+[92m[12:35:08.043] [notification#39952] ACK ok (total processadas por esta instância: 45)[0m
+[96m[12:35:08.043] [notification#39952] recebeu pedido.enviado | pedido PED-9BF37561[0m
+[92m[12:35:08.344] [notification#39952]    e-mail para Cliente Rajada 2: Pedido PED-9BF37561 enviado! Código de rastreio: BR594713561.[0m
+[92m[12:35:08.344] [notification#39952] ACK ok (total processadas por esta instância: 46)[0m
+[96m[12:35:08.344] [notification#39952] recebeu pagamento.aprovado | pedido PED-25B883AB[0m
+[92m[12:35:08.645] [notification#39952]    e-mail para Cliente Rajada 3: Pagamento do pedido PED-25B883AB aprovado![0m
+[92m[12:35:08.645] [notification#39952] ACK ok (total processadas por esta instância: 47)[0m
+[96m[12:35:08.646] [notification#39952] recebeu estoque.reservado | pedido PED-24406575[0m
+[92m[12:35:08.946] [notification#39952]    e-mail para Cliente Rajada 4: Os itens do pedido PED-24406575 foram separados no estoque.[0m
+[92m[12:35:08.946] [notification#39952] ACK ok (total processadas por esta instância: 48)[0m
+[96m[12:35:08.947] [notification#39952] recebeu pagamento.aprovado | pedido PED-24406575[0m
+[92m[12:35:09.248] [notification#39952]    e-mail para Cliente Rajada 4: Pagamento do pedido PED-24406575 aprovado![0m
+[92m[12:35:09.248] [notification#39952] ACK ok (total processadas por esta instância: 49)[0m
+[96m[12:35:09.249] [notification#39952] recebeu pedido.enviado | pedido PED-25B883AB[0m
+[92m[12:35:09.549] [notification#39952]    e-mail para Cliente Rajada 3: Pedido PED-25B883AB enviado! Código de rastreio: BR870407236.[0m
+[92m[12:35:09.550] [notification#39952] ACK ok (total processadas por esta instância: 50)[0m
+[96m[12:35:09.550] [notification#39952] recebeu estoque.reservado | pedido PED-37325744[0m
+[92m[12:35:09.851] [notification#39952]    e-mail para Cliente Rajada 5: Os itens do pedido PED-37325744 foram separados no estoque.[0m
+[92m[12:35:09.851] [notification#39952] ACK ok (total processadas por esta instância: 51)[0m
+[96m[12:35:09.852] [notification#39952] recebeu pagamento.aprovado | pedido PED-37325744[0m
+[92m[12:35:10.152] [notification#39952]    e-mail para Cliente Rajada 5: Pagamento do pedido PED-37325744 aprovado![0m
+[92m[12:35:10.152] [notification#39952] ACK ok (total processadas por esta instância: 52)[0m
+[96m[12:35:10.153] [notification#39952] recebeu pedido.enviado | pedido PED-24406575[0m
+[92m[12:35:10.454] [notification#39952]    e-mail para Cliente Rajada 4: Pedido PED-24406575 enviado! Código de rastreio: BR424937497.[0m
+[92m[12:35:10.454] [notification#39952] ACK ok (total processadas por esta instância: 53)[0m
+[96m[12:35:10.454] [notification#39952] recebeu pagamento.aprovado | pedido PED-F7A7CD6F[0m
+[92m[12:35:10.755] [notification#39952]    e-mail para Cliente Rajada 6: Pagamento do pedido PED-F7A7CD6F aprovado![0m
+[92m[12:35:10.755] [notification#39952] ACK ok (total processadas por esta instância: 54)[0m
+[96m[12:35:10.756] [notification#39952] recebeu estoque.reservado | pedido PED-F7A7CD6F[0m
+[92m[12:35:11.056] [notification#39952]    e-mail para Cliente Rajada 6: Os itens do pedido PED-F7A7CD6F foram separados no estoque.[0m
+[92m[12:35:11.056] [notification#39952] ACK ok (total processadas por esta instância: 55)[0m
+[96m[12:35:11.057] [notification#39952] recebeu pedido.enviado | pedido PED-37325744[0m
+[92m[12:35:11.357] [notification#39952]    e-mail para Cliente Rajada 5: Pedido PED-37325744 enviado! Código de rastreio: BR927537348.[0m
+[92m[12:35:11.358] [notification#39952] ACK ok (total processadas por esta instância: 56)[0m
+[96m[12:35:11.358] [notification#39952] recebeu estoque.reservado | pedido PED-9DEEE0B6[0m
+[92m[12:35:11.658] [notification#39952]    e-mail para Cliente Rajada 7: Os itens do pedido PED-9DEEE0B6 foram separados no estoque.[0m
+[92m[12:35:11.659] [notification#39952] ACK ok (total processadas por esta instância: 57)[0m
+[96m[12:35:11.659] [notification#39952] recebeu pagamento.aprovado | pedido PED-9DEEE0B6[0m
+[92m[12:35:11.960] [notification#39952]    e-mail para Cliente Rajada 7: Pagamento do pedido PED-9DEEE0B6 aprovado![0m
+[92m[12:35:11.961] [notification#39952] ACK ok (total processadas por esta instância: 58)[0m
+[96m[12:35:11.961] [notification#39952] recebeu pagamento.aprovado | pedido PED-B0419883[0m
+[92m[12:35:12.261] [notification#39952]    e-mail para Cliente Rajada 8: Pagamento do pedido PED-B0419883 aprovado![0m
+[92m[12:35:12.262] [notification#39952] ACK ok (total processadas por esta instância: 59)[0m
+[96m[12:35:12.262] [notification#39952] recebeu pedido.enviado | pedido PED-F7A7CD6F[0m
+[92m[12:35:12.563] [notification#39952]    e-mail para Cliente Rajada 6: Pedido PED-F7A7CD6F enviado! Código de rastreio: BR208687458.[0m
+[92m[12:35:12.563] [notification#39952] ACK ok (total processadas por esta instância: 60)[0m
+[96m[12:35:12.564] [notification#39952] recebeu estoque.reservado | pedido PED-B0419883[0m
+[92m[12:35:12.864] [notification#39952]    e-mail para Cliente Rajada 8: Os itens do pedido PED-B0419883 foram separados no estoque.[0m
+[92m[12:35:12.864] [notification#39952] ACK ok (total processadas por esta instância: 61)[0m
+[96m[12:35:12.865] [notification#39952] recebeu pedido.enviado | pedido PED-9DEEE0B6[0m
+[92m[12:35:13.165] [notification#39952]    e-mail para Cliente Rajada 7: Pedido PED-9DEEE0B6 enviado! Código de rastreio: BR978663655.[0m
+[92m[12:35:13.165] [notification#39952] ACK ok (total processadas por esta instância: 62)[0m
+[96m[12:35:13.166] [notification#39952] recebeu estoque.reservado | pedido PED-31404A61[0m
+[92m[12:35:13.467] [notification#39952]    e-mail para Cliente Rajada 9: Os itens do pedido PED-31404A61 foram separados no estoque.[0m
+[92m[12:35:13.467] [notification#39952] ACK ok (total processadas por esta instância: 63)[0m
+[96m[12:35:13.467] [notification#39952] recebeu pagamento.aprovado | pedido PED-31404A61[0m
+[92m[12:35:13.767] [notification#39952]    e-mail para Cliente Rajada 9: Pagamento do pedido PED-31404A61 aprovado![0m
+[92m[12:35:13.768] [notification#39952] ACK ok (total processadas por esta instância: 64)[0m
+[96m[12:35:13.768] [notification#39952] recebeu pagamento.aprovado | pedido PED-4D8683CE[0m
+[92m[12:35:14.070] [notification#39952]    e-mail para Cliente Rajada 10: Pagamento do pedido PED-4D8683CE aprovado![0m
+[92m[12:35:14.072] [notification#39952] ACK ok (total processadas por esta instância: 65)[0m
+[96m[12:35:14.072] [notification#39952] recebeu pedido.enviado | pedido PED-B0419883[0m
+[92m[12:35:14.375] [notification#39952]    e-mail para Cliente Rajada 8: Pedido PED-B0419883 enviado! Código de rastreio: BR544356231.[0m
+[92m[12:35:14.376] [notification#39952] ACK ok (total processadas por esta instância: 66)[0m
+[96m[12:35:14.376] [notification#39952] recebeu estoque.reservado | pedido PED-4D8683CE[0m
+[92m[12:35:14.676] [notification#39952]    e-mail para Cliente Rajada 10: Os itens do pedido PED-4D8683CE foram separados no estoque.[0m
+[92m[12:35:14.676] [notification#39952] ACK ok (total processadas por esta instância: 67)[0m
+[96m[12:35:14.677] [notification#39952] recebeu pedido.enviado | pedido PED-31404A61[0m
+[92m[12:35:14.978] [notification#39952]    e-mail para Cliente Rajada 9: Pedido PED-31404A61 enviado! Código de rastreio: BR799866247.[0m
+[92m[12:35:14.978] [notification#39952] ACK ok (total processadas por esta instância: 68)[0m
+[96m[12:35:15.651] [notification#39952] recebeu pedido.enviado | pedido PED-4D8683CE[0m
+[92m[12:35:15.951] [notification#39952]    e-mail para Cliente Rajada 10: Pedido PED-4D8683CE enviado! Código de rastreio: BR407295157.[0m
+[92m[12:35:15.951] [notification#39952] ACK ok (total processadas por esta instância: 69)[0m

@@ -1,0 +1,11 @@
+services:
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    container_name: loja-rabbitmq
+    ports:
+      - "5672:5672"   # AMQP (aplicação)
+      - "15672:15672" # Painel RabbitMQ Management (guest/guest)
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq/mnesia  # mantém filas duráveis após reiniciar o broker
+volumes:
+  rabbitmq_data:

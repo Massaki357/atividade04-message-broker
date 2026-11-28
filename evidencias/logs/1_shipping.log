@@ -1,0 +1,65 @@
+[93m[12:27:54.385] [shipping#33680] conectado, aguardando mensagens da fila 'q.expedicao' (Ctrl+C para parar)[0m
+[96m[12:28:02.222] [shipping#33680] recebeu pagamento.aprovado | pedido PED-2E459796[0m
+[96m[12:28:03.222] [shipping#33680]    etiqueta gerada, rastreio BR210994491[0m
+[96m[12:28:03.270] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:28:03.270] [shipping#33680] ACK ok (total processadas por esta instância: 1)[0m
+[96m[12:28:33.063] [shipping#33680] recebeu pagamento.aprovado | pedido PED-908F5E73[0m
+[96m[12:28:34.064] [shipping#33680]    etiqueta gerada, rastreio BR838172430[0m
+[96m[12:28:34.068] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:28:34.068] [shipping#33680] ACK ok (total processadas por esta instância: 2)[0m
+[96m[12:33:20.952] [shipping#33680] recebeu pagamento.aprovado | pedido PED-6AFD235B[0m
+[96m[12:33:21.952] [shipping#33680]    etiqueta gerada, rastreio BR945580146[0m
+[96m[12:33:21.957] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:33:21.958] [shipping#33680] ACK ok (total processadas por esta instância: 3)[0m
+[96m[12:33:22.999] [shipping#33680] recebeu pagamento.aprovado | pedido PED-2AC904E7[0m
+[96m[12:33:24.000] [shipping#33680]    etiqueta gerada, rastreio BR213409859[0m
+[96m[12:33:24.004] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:33:24.004] [shipping#33680] ACK ok (total processadas por esta instância: 4)[0m
+[96m[12:33:25.047] [shipping#33680] recebeu pagamento.aprovado | pedido PED-F47A734E[0m
+[96m[12:33:26.048] [shipping#33680]    etiqueta gerada, rastreio BR125638833[0m
+[96m[12:33:26.052] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:33:26.052] [shipping#33680] ACK ok (total processadas por esta instância: 5)[0m
+[96m[12:33:27.095] [shipping#33680] recebeu pagamento.aprovado | pedido PED-FDF4AF95[0m
+[96m[12:33:28.095] [shipping#33680]    etiqueta gerada, rastreio BR431466790[0m
+[96m[12:33:28.099] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:33:28.099] [shipping#33680] ACK ok (total processadas por esta instância: 6)[0m
+[96m[12:35:05.224] [shipping#33680] recebeu pagamento.aprovado | pedido PED-88D68A60[0m
+[96m[12:35:06.225] [shipping#33680]    etiqueta gerada, rastreio BR419071363[0m
+[96m[12:35:06.227] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:06.228] [shipping#33680] ACK ok (total processadas por esta instância: 7)[0m
+[96m[12:35:06.228] [shipping#33680] recebeu pagamento.aprovado | pedido PED-9BF37561[0m
+[96m[12:35:07.229] [shipping#33680]    etiqueta gerada, rastreio BR594713561[0m
+[96m[12:35:07.274] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:07.274] [shipping#33680] ACK ok (total processadas por esta instância: 8)[0m
+[96m[12:35:07.279] [shipping#33680] recebeu pagamento.aprovado | pedido PED-25B883AB[0m
+[96m[12:35:08.279] [shipping#33680]    etiqueta gerada, rastreio BR870407236[0m
+[96m[12:35:08.325] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:08.325] [shipping#33680] ACK ok (total processadas por esta instância: 9)[0m
+[96m[12:35:08.325] [shipping#33680] recebeu pagamento.aprovado | pedido PED-24406575[0m
+[96m[12:35:09.326] [shipping#33680]    etiqueta gerada, rastreio BR424937497[0m
+[96m[12:35:09.373] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:09.373] [shipping#33680] ACK ok (total processadas por esta instância: 10)[0m
+[96m[12:35:09.374] [shipping#33680] recebeu pagamento.aprovado | pedido PED-37325744[0m
+[96m[12:35:10.374] [shipping#33680]    etiqueta gerada, rastreio BR927537348[0m
+[96m[12:35:10.420] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:10.421] [shipping#33680] ACK ok (total processadas por esta instância: 11)[0m
+[96m[12:35:10.421] [shipping#33680] recebeu pagamento.aprovado | pedido PED-F7A7CD6F[0m
+[96m[12:35:11.422] [shipping#33680]    etiqueta gerada, rastreio BR208687458[0m
+[96m[12:35:11.466] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:11.466] [shipping#33680] ACK ok (total processadas por esta instância: 12)[0m
+[96m[12:35:11.467] [shipping#33680] recebeu pagamento.aprovado | pedido PED-9DEEE0B6[0m
+[96m[12:35:12.467] [shipping#33680]    etiqueta gerada, rastreio BR978663655[0m
+[96m[12:35:12.513] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:12.514] [shipping#33680] ACK ok (total processadas por esta instância: 13)[0m
+[96m[12:35:12.514] [shipping#33680] recebeu pagamento.aprovado | pedido PED-B0419883[0m
+[96m[12:35:13.514] [shipping#33680]    etiqueta gerada, rastreio BR544356231[0m
+[96m[12:35:13.560] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:13.561] [shipping#33680] ACK ok (total processadas por esta instância: 14)[0m
+[96m[12:35:13.561] [shipping#33680] recebeu pagamento.aprovado | pedido PED-31404A61[0m
+[96m[12:35:14.562] [shipping#33680]    etiqueta gerada, rastreio BR799866247[0m
+[96m[12:35:14.608] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:14.608] [shipping#33680] ACK ok (total processadas por esta instância: 15)[0m
+[96m[12:35:14.609] [shipping#33680] recebeu pagamento.aprovado | pedido PED-4D8683CE[0m
+[96m[12:35:15.609] [shipping#33680]    etiqueta gerada, rastreio BR407295157[0m
+[96m[12:35:15.653] [shipping#33680]    publicou -> pedido.enviado[0m
+[92m[12:35:15.653] [shipping#33680] ACK ok (total processadas por esta instância: 16)[0m

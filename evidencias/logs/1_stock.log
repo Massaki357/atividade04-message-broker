@@ -1,0 +1,77 @@
+[93m[12:27:54.385] [stock#37828] conectado, aguardando mensagens da fila 'q.estoque' (Ctrl+C para parar)[0m
+[96m[12:28:00.175] [stock#37828] recebeu pedido.criado | pedido PED-2E459796[0m
+[96m[12:28:01.175] [stock#37828]    reservou 1x teclado (restam 49)[0m
+[96m[12:28:01.175] [stock#37828]    reservou 2x mouse (restam 78)[0m
+[96m[12:28:01.223] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:28:01.223] [stock#37828] ACK ok (total processadas por esta instância: 1)[0m
+[96m[12:28:31.061] [stock#37828] recebeu pedido.criado | pedido PED-908F5E73[0m
+[96m[12:28:32.062] [stock#37828]    reservou 1x monitor (restam 19)[0m
+[96m[12:28:32.062] [stock#37828]    reservou 1x headset (restam 39)[0m
+[96m[12:28:32.067] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:28:32.068] [stock#37828] ACK ok (total processadas por esta instância: 2)[0m
+[96m[12:33:00.749] [stock#37828] recebeu pedido.criado | pedido PED-6AFD235B[0m
+[96m[12:33:01.750] [stock#37828]    reservou 1x monitor (restam 18)[0m
+[96m[12:33:01.754] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:33:01.754] [stock#37828] ACK ok (total processadas por esta instância: 3)[0m
+[96m[12:33:03.828] [stock#37828] recebeu pedido.criado | pedido PED-2AC904E7[0m
+[96m[12:33:04.828] [stock#37828]    reservou 1x teclado (restam 48)[0m
+[96m[12:33:04.832] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:33:04.832] [stock#37828] ACK ok (total processadas por esta instância: 4)[0m
+[96m[12:33:04.833] [stock#37828] recebeu pedido.criado | pedido PED-F47A734E[0m
+[96m[12:33:05.833] [stock#37828]    reservou 1x headset (restam 38)[0m
+[96m[12:33:05.879] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:33:05.879] [stock#37828] ACK ok (total processadas por esta instância: 5)[0m
+[96m[12:33:05.879] [stock#37828] recebeu pedido.criado | pedido PED-FDF4AF95[0m
+[96m[12:33:06.879] [stock#37828]    reservou 1x mouse (restam 77)[0m
+[96m[12:33:06.927] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:33:06.927] [stock#37828] ACK ok (total processadas por esta instância: 6)[0m
+[96m[12:33:55.513] [stock#37828] recebeu pedido.criado | pedido PED-44E0DF52[0m
+[96m[12:33:56.514] [stock#37828]    reservou 1x notebook (restam 9)[0m
+[96m[12:33:56.518] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:33:56.518] [stock#37828] ACK ok (total processadas por esta instância: 7)[0m
+[96m[12:33:56.519] [stock#37828] recebeu pedido.criado | pedido PED-CORROMP-C69A[0m
+[91m[12:33:57.519] [stock#37828] NACK (requeue=False) -> DLQ | motivo: payload inválido: pedido sem itens[0m
+[96m[12:33:57.520] [stock#37828] recebeu pagamento.recusado | pedido PED-44E0DF52[0m
+[93m[12:33:58.520] [stock#37828]    devolveu 1x notebook (agora 10)[0m
+[96m[12:33:58.567] [stock#37828]    publicou -> estoque.liberado[0m
+[92m[12:33:58.568] [stock#37828] ACK ok (total processadas por esta instância: 8)[0m
+[96m[12:35:03.221] [stock#37828] recebeu pedido.criado | pedido PED-88D68A60[0m
+[96m[12:35:04.221] [stock#37828]    reservou 1x teclado (restam 47)[0m
+[96m[12:35:04.225] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:04.225] [stock#37828] ACK ok (total processadas por esta instância: 9)[0m
+[96m[12:35:04.225] [stock#37828] recebeu pedido.criado | pedido PED-9BF37561[0m
+[96m[12:35:05.226] [stock#37828]    reservou 1x mouse (restam 76)[0m
+[96m[12:35:05.270] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:05.270] [stock#37828] ACK ok (total processadas por esta instância: 10)[0m
+[96m[12:35:05.270] [stock#37828] recebeu pedido.criado | pedido PED-25B883AB[0m
+[96m[12:35:06.271] [stock#37828]    reservou 1x monitor (restam 17)[0m
+[96m[12:35:06.317] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:06.317] [stock#37828] ACK ok (total processadas por esta instância: 11)[0m
+[96m[12:35:06.318] [stock#37828] recebeu pedido.criado | pedido PED-24406575[0m
+[96m[12:35:07.318] [stock#37828]    reservou 1x headset (restam 37)[0m
+[96m[12:35:07.366] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:07.366] [stock#37828] ACK ok (total processadas por esta instância: 12)[0m
+[96m[12:35:07.366] [stock#37828] recebeu pedido.criado | pedido PED-37325744[0m
+[96m[12:35:08.367] [stock#37828]    reservou 1x teclado (restam 46)[0m
+[96m[12:35:08.413] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:08.414] [stock#37828] ACK ok (total processadas por esta instância: 13)[0m
+[96m[12:35:08.414] [stock#37828] recebeu pedido.criado | pedido PED-F7A7CD6F[0m
+[96m[12:35:09.415] [stock#37828]    reservou 1x mouse (restam 75)[0m
+[96m[12:35:09.461] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:09.461] [stock#37828] ACK ok (total processadas por esta instância: 14)[0m
+[96m[12:35:09.462] [stock#37828] recebeu pedido.criado | pedido PED-9DEEE0B6[0m
+[96m[12:35:10.462] [stock#37828]    reservou 1x monitor (restam 16)[0m
+[96m[12:35:10.510] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:10.510] [stock#37828] ACK ok (total processadas por esta instância: 15)[0m
+[96m[12:35:10.511] [stock#37828] recebeu pedido.criado | pedido PED-B0419883[0m
+[96m[12:35:11.511] [stock#37828]    reservou 1x headset (restam 36)[0m
+[96m[12:35:11.558] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:11.558] [stock#37828] ACK ok (total processadas por esta instância: 16)[0m
+[96m[12:35:11.559] [stock#37828] recebeu pedido.criado | pedido PED-31404A61[0m
+[96m[12:35:12.559] [stock#37828]    reservou 1x teclado (restam 45)[0m
+[96m[12:35:12.605] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:12.605] [stock#37828] ACK ok (total processadas por esta instância: 17)[0m
+[96m[12:35:12.605] [stock#37828] recebeu pedido.criado | pedido PED-4D8683CE[0m
+[96m[12:35:13.606] [stock#37828]    reservou 1x mouse (restam 74)[0m
+[96m[12:35:13.654] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:35:13.655] [stock#37828] ACK ok (total processadas por esta instância: 18)[0m

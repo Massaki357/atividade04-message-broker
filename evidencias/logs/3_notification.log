@@ -1,0 +1,15 @@
+[96m[12:33:55.513] [notification#39952] recebeu pedido.criado | pedido PED-44E0DF52[0m
+[92m[12:33:55.814] [notification#39952]    e-mail para Gabriela Nunes: Recebemos seu pedido PED-44E0DF52 (R$ 7499.00). Ele está em processamento.[0m
+[92m[12:33:55.814] [notification#39952] ACK ok (total processadas por esta instância: 25)[0m
+[96m[12:33:55.838] [notification#39952] recebeu pedido.criado | pedido PED-CORROMP-C69A[0m
+[92m[12:33:56.139] [notification#39952]    e-mail para Produtor com defeito: Atualização do pedido PED-CORROMP-C69A (pedido.criado).[0m
+[92m[12:33:56.139] [notification#39952] ACK ok (total processadas por esta instância: 26)[0m
+[96m[12:33:56.515] [notification#39952] recebeu estoque.reservado | pedido PED-44E0DF52[0m
+[92m[12:33:56.815] [notification#39952]    e-mail para Gabriela Nunes: Os itens do pedido PED-44E0DF52 foram separados no estoque.[0m
+[92m[12:33:56.815] [notification#39952] ACK ok (total processadas por esta instância: 27)[0m
+[96m[12:33:57.515] [notification#39952] recebeu pagamento.recusado | pedido PED-44E0DF52[0m
+[92m[12:33:57.815] [notification#39952]    e-mail para Gabriela Nunes: Pagamento do pedido PED-44E0DF52 recusado: sem limite (limite R$ 5000.00).[0m
+[92m[12:33:57.815] [notification#39952] ACK ok (total processadas por esta instância: 28)[0m
+[96m[12:33:58.566] [notification#39952] recebeu estoque.liberado | pedido PED-44E0DF52[0m
+[92m[12:33:58.866] [notification#39952]    e-mail para Gabriela Nunes: A reserva dos itens do pedido PED-44E0DF52 foi cancelada.[0m
+[92m[12:33:58.866] [notification#39952] ACK ok (total processadas por esta instância: 29)[0m

@@ -1,0 +1,42 @@
+[93m[12:33:18.906] [payment#34056] conectado, aguardando mensagens da fila 'q.pagamentos' (Ctrl+C para parar)[0m
+[96m[12:33:18.906] [payment#34056] recebeu pedido.criado | pedido PED-6AFD235B (REENTREGUE: tinha ficado sem ACK antes de uma queda)[0m
+[96m[12:33:20.956] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:33:20.957] [payment#34056]    pagamento de R$ 1499.00 APROVADO[0m
+[92m[12:33:20.957] [payment#34056] ACK ok (total processadas por esta instância: 1)[0m
+[96m[12:33:20.957] [payment#34056] recebeu pedido.criado | pedido PED-2AC904E7[0m
+[96m[12:33:23.001] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:33:23.001] [payment#34056]    pagamento de R$ 349.90 APROVADO[0m
+[92m[12:33:23.001] [payment#34056] ACK ok (total processadas por esta instância: 2)[0m
+[96m[12:33:23.002] [payment#34056] recebeu pedido.criado | pedido PED-F47A734E[0m
+[96m[12:33:25.049] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:33:25.049] [payment#34056]    pagamento de R$ 259.00 APROVADO[0m
+[92m[12:33:25.049] [payment#34056] ACK ok (total processadas por esta instância: 3)[0m
+[96m[12:33:25.050] [payment#34056] recebeu pedido.criado | pedido PED-FDF4AF95[0m
+[96m[12:33:27.097] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:33:27.097] [payment#34056]    pagamento de R$ 129.90 APROVADO[0m
+[92m[12:33:27.097] [payment#34056] ACK ok (total processadas por esta instância: 4)[0m
+[96m[12:33:55.513] [payment#34056] recebeu pedido.criado | pedido PED-44E0DF52[0m
+[96m[12:33:57.518] [payment#34056]    publicou -> pagamento.recusado[0m
+[91m[12:33:57.518] [payment#34056] NACK (requeue=False) -> DLQ | motivo: pagamento recusado: R$ 7499.00 acima do limite de R$ 5000.00[0m
+[96m[12:33:57.519] [payment#34056] recebeu pedido.criado | pedido PED-CORROMP-C69A[0m
+[91m[12:33:59.519] [payment#34056] NACK (requeue=False) -> DLQ | motivo: payload inválido (pedido_id/total): {'pedido_id': 'PED-CORROMP-C69A', 'cliente': 'Produtor com defeito', 'total': 'abc', 'itens': None}[0m
+[96m[12:35:03.221] [payment#34056] recebeu pedido.criado | pedido PED-88D68A60[0m
+[96m[12:35:05.234] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:35:05.234] [payment#34056]    pagamento de R$ 349.90 APROVADO[0m
+[92m[12:35:05.234] [payment#34056] ACK ok (total processadas por esta instância: 5)[0m
+[96m[12:35:05.236] [payment#34056] recebeu pedido.criado | pedido PED-25B883AB[0m
+[96m[12:35:07.284] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:35:07.284] [payment#34056]    pagamento de R$ 1499.00 APROVADO[0m
+[92m[12:35:07.284] [payment#34056] ACK ok (total processadas por esta instância: 6)[0m
+[96m[12:35:07.285] [payment#34056] recebeu pedido.criado | pedido PED-37325744[0m
+[96m[12:35:09.333] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:35:09.333] [payment#34056]    pagamento de R$ 349.90 APROVADO[0m
+[92m[12:35:09.333] [payment#34056] ACK ok (total processadas por esta instância: 7)[0m
+[96m[12:35:09.334] [payment#34056] recebeu pedido.criado | pedido PED-9DEEE0B6[0m
+[96m[12:35:11.383] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:35:11.383] [payment#34056]    pagamento de R$ 1499.00 APROVADO[0m
+[92m[12:35:11.383] [payment#34056] ACK ok (total processadas por esta instância: 8)[0m
+[96m[12:35:11.384] [payment#34056] recebeu pedido.criado | pedido PED-31404A61[0m
+[96m[12:35:13.429] [payment#34056]    publicou -> pagamento.aprovado[0m
+[92m[12:35:13.429] [payment#34056]    pagamento de R$ 349.90 APROVADO[0m
+[92m[12:35:13.429] [payment#34056] ACK ok (total processadas por esta instância: 9)[0m

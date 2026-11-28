@@ -1,0 +1,10 @@
+[96m[12:33:55.513] [stock#37828] recebeu pedido.criado | pedido PED-44E0DF52[0m
+[96m[12:33:56.514] [stock#37828]    reservou 1x notebook (restam 9)[0m
+[96m[12:33:56.518] [stock#37828]    publicou -> estoque.reservado[0m
+[92m[12:33:56.518] [stock#37828] ACK ok (total processadas por esta instância: 7)[0m
+[96m[12:33:56.519] [stock#37828] recebeu pedido.criado | pedido PED-CORROMP-C69A[0m
+[91m[12:33:57.519] [stock#37828] NACK (requeue=False) -> DLQ | motivo: payload inválido: pedido sem itens[0m
+[96m[12:33:57.520] [stock#37828] recebeu pagamento.recusado | pedido PED-44E0DF52[0m
+[93m[12:33:58.520] [stock#37828]    devolveu 1x notebook (agora 10)[0m
+[96m[12:33:58.567] [stock#37828]    publicou -> estoque.liberado[0m
+[92m[12:33:58.568] [stock#37828] ACK ok (total processadas por esta instância: 8)[0m

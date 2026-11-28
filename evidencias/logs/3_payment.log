@@ -1,0 +1,5 @@
+[96m[12:33:55.513] [payment#34056] recebeu pedido.criado | pedido PED-44E0DF52[0m
+[96m[12:33:57.518] [payment#34056]    publicou -> pagamento.recusado[0m
+[91m[12:33:57.518] [payment#34056] NACK (requeue=False) -> DLQ | motivo: pagamento recusado: R$ 7499.00 acima do limite de R$ 5000.00[0m
+[96m[12:33:57.519] [payment#34056] recebeu pedido.criado | pedido PED-CORROMP-C69A[0m
+[91m[12:33:59.519] [payment#34056] NACK (requeue=False) -> DLQ | motivo: payload inválido (pedido_id/total): {'pedido_id': 'PED-CORROMP-C69A', 'cliente': 'Produtor com defeito', 'total': 'abc', 'itens': None}[0m

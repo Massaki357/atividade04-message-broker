@@ -1,0 +1,21 @@
+[93m[12:34:49.583] [payment#11676] conectado, aguardando mensagens da fila 'q.pagamentos' (Ctrl+C para parar)[0m
+[96m[12:35:03.271] [payment#11676] recebeu pedido.criado | pedido PED-9BF37561[0m
+[96m[12:35:05.319] [payment#11676]    publicou -> pagamento.aprovado[0m
+[92m[12:35:05.319] [payment#11676]    pagamento de R$ 129.90 APROVADO[0m
+[92m[12:35:05.319] [payment#11676] ACK ok (total processadas por esta instância: 1)[0m
+[96m[12:35:05.320] [payment#11676] recebeu pedido.criado | pedido PED-24406575[0m
+[96m[12:35:07.368] [payment#11676]    publicou -> pagamento.aprovado[0m
+[92m[12:35:07.368] [payment#11676]    pagamento de R$ 259.00 APROVADO[0m
+[92m[12:35:07.368] [payment#11676] ACK ok (total processadas por esta instância: 2)[0m
+[96m[12:35:07.368] [payment#11676] recebeu pedido.criado | pedido PED-F7A7CD6F[0m
+[96m[12:35:09.417] [payment#11676]    publicou -> pagamento.aprovado[0m
+[92m[12:35:09.417] [payment#11676]    pagamento de R$ 129.90 APROVADO[0m
+[92m[12:35:09.417] [payment#11676] ACK ok (total processadas por esta instância: 3)[0m
+[96m[12:35:09.418] [payment#11676] recebeu pedido.criado | pedido PED-B0419883[0m
+[96m[12:35:11.465] [payment#11676]    publicou -> pagamento.aprovado[0m
+[92m[12:35:11.465] [payment#11676]    pagamento de R$ 259.00 APROVADO[0m
+[92m[12:35:11.465] [payment#11676] ACK ok (total processadas por esta instância: 4)[0m
+[96m[12:35:11.465] [payment#11676] recebeu pedido.criado | pedido PED-4D8683CE[0m
+[96m[12:35:13.516] [payment#11676]    publicou -> pagamento.aprovado[0m
+[92m[12:35:13.516] [payment#11676]    pagamento de R$ 129.90 APROVADO[0m
+[92m[12:35:13.516] [payment#11676] ACK ok (total processadas por esta instância: 5)[0m
