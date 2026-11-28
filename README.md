@@ -92,6 +92,11 @@ python -m venv .venv
 .venv\Scripts\python workers/notification_service.py
 ```
 
+**Um clique (Windows):** depois dos passos 1 e 2 feitos uma vez, `INICIAR_APRESENTACAO.bat` liga o Docker e o RabbitMQ,
+fecha janelas antigas, esvazia as filas, abre os 5 processos, a loja, o painel e o roteiro.
+`INICIAR_SEGUNDO_PAYMENT.bat` abre a 2ª instância do payment. Para instalar tudo num computador novo
+com o Claude Code ou o Codex, use o prompt de `PROMPT_INSTALACAO.md`.
+
 **Atalho (Windows):** em vez de abrir os 5 terminais à mão, o script abaixo abre uma janela para cada processo.
 `-SegundoPayment` abre mais uma instância do payment, e `limpar_filas.ps1` esvazia as filas:
 
